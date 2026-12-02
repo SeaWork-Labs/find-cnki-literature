@@ -1,0 +1,4 @@
+{
+  "releaseVersion": "1.0.0",
+  "description": "Search, verify, and cite CNKI journal articles for Chinese academic writing. Use for 知网文献检索, claim-level reference matching, replacement of weak references, or Word superscript citations. Default to formal publications from 2019 through 2023 and prioritize directly relevant core journals. Citation and download counts are optional tie-breakers."
+}

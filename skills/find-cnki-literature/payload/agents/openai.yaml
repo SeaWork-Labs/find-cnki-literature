@@ -1,0 +1,4 @@
+interface:
+  display_name: "知网文献检索与Word引文标注"
+  short_description: "按正文论点筛选2019—2023年知网核心期刊文献并规范标注"
+  default_prompt: "Use $find-cnki-literature to find 2019–2023 CNKI articles in relevant core journals, verify direct support for each cited claim, and add numbered superscript citations to my Word paper."
